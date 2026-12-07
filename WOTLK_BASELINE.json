@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "repository_version": "76-wotlk.1",
+  "target": "Original WoW 3.3.5a build12340",
+  "interface": 30300,
+  "lua": "5.1",
+  "libstub_minor": 76,
+  "source_repository": "NoM0Re/WeakAuras-WotLK",
+  "source_commit": "2a54b006fbd2e16757dd08b493264c24242a18b5",
+  "source_directory": "WeakAuras/Libs/LibGetFrame-1.0",
+  "source_url": "https://github.com/NoM0Re/WeakAuras-WotLK/tree/2a54b006fbd2e16757dd08b493264c24242a18b5/WeakAuras/Libs/LibGetFrame-1.0",
+  "automatic_upstream_sync": false,
+  "modern_parent_relation": "historical only; not the runtime source",
+  "withdrawn_scanner_overlay_included": false,
+  "runtime_algorithm_changes_from_wotlk_source": false,
+  "files": {
+    "WeakAuras/Libs/LibGetFrame-1.0/LibGetFrame-1.0.lua": "454bd354588b7397c38244a483b9abdbf2b7be679c801f71cde4010d10107035",
+    "WeakAuras/Libs/LibGetFrame-1.0/LibGetFrame-1.0.xml": "27925d85efa7b937e682b3f0d75f7ec36c23135868cbf198f27c1a003516116e",
+    "WeakAuras/Libs/LibGetFrame-1.0/LICENCE.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "WeakAuras/Libs/LibGetFrame-1.0/CallbackHandler-1.0/CallbackHandler-1.0.lua": "0523dc573c6cb4897e41bc44ab71d3c1a4f1b2745cf4262a2df1b4480d012faa",
+    "WeakAuras/Libs/LibGetFrame-1.0/CallbackHandler-1.0/CallbackHandler-1.0.xml": "9310765c5310a395652e60a04f378e836785deb6f0b7181a448c74751d6f0185",
+    "WeakAuras/Libs/LibGetFrame-1.0/LibStub/LibStub.lua": "f378dd3e36f8c6cf6e72bdb79a41171649f59b07d6489ff3e7dab94403a2e9b1"
+  },
+  "created_at_utc": "2026-12-07T04:54:20.750976+00:00"
+}

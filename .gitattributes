@@ -1,0 +1,5 @@
+Source/** -text
+LICENSE.txt -text
+*.md text eol=lf
+*.json text eol=lf
+VERSION text eol=lf
